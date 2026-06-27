@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React.js en la Construcción de Aplicaciones Web Dinámicas
 
 ## Investigación Documental
@@ -140,3 +141,6 @@ El uso de Props, Hooks y renderizado dinámico mejora significativamente la expe
 Carrera de Desarrollo de Software
 
 Instituto Superior Tecnológico Almirante Illingworth
+=======
+# React-Investigacion
+>>>>>>> fed87fc1724c362fe1fe8f1800ab55c552483851
